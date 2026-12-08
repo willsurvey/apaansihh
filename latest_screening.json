@@ -1,28 +1,22 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-05 03:04:53 WIB",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-08 07:20:25 WIB",
+  "date": "2026-12-08",
   "mode": "FULL_STOCKBIT",
-  "session_label": "PRE_MARKET_WEEKEND (Saturday)",
-  "session_warning": "⚠️ Screening dijalankan di akhir pekan — gunakan sebagai referensi persiapan, bukan sinyal eksekusi langsung.",
+  "session_label": "MARKET_DAY",
+  "session_warning": null,
   "mode_warning": null,
   "total_saham": 0,
   "market_context": {
-    "ihsg_close": 5413,
-    "ihsg_change_pct": -0.39,
+    "ihsg_close": 5410,
+    "ihsg_change_pct": -0.05,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
-    "market_safe": true,
-    "warning": null
+    "market_safe": false,
+    "warning": "IHSG turun 3 hari berturut-turut. Tidak ada output hari ini."
   },
   "screening_summary": {
-    "universe": 960,
-    "after_liquidity": 85,
-    "after_accumulation": 19,
-    "after_trend": 5,
-    "after_smc": 3,
-    "after_entry": 1,
-    "final": 0
+    "stopped": "market_unsafe"
   },
   "config": {
     "strategy": "Pre-Market Intraday — Limit Order",
